@@ -17,11 +17,11 @@ body {
  * https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme
  */
 body {
-    color: #fdfdfd;
+    color: #f0e6e6;
     background-color: #322;
 }
 #content {
-    background-color: #1f0909;
+    background-color: #210a0a;
 }
 a {
     color: #00fafa;
@@ -129,7 +129,7 @@ li:first-child {
     border-style: solid;
     border-radius: 5px;
     /* Override what we set as the custom "a" colors */
-    color: white !important;
+    color: #f5f5f5 !important;
     text-decoration: none;
     font-family: monospace;
     font-weight: bold;
